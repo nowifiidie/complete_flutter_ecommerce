@@ -1,4 +1,4 @@
-package com.santosenoque.chatapp;
+package com.example.numericalmethodscoach;
 
 import android.os.Bundle;
 import io.flutter.app.FlutterActivity;
